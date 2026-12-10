@@ -1,1 +1,3 @@
-# net_practice
+## Resources
+
+* [What is IPv4](https://www.geeksforgeeks.org/computer-networks/what-is-ipv4/)
