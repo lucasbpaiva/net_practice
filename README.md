@@ -6,3 +6,7 @@
 * [Default Gateway in Networking](https://www.geeksforgeeks.org/computer-networks/default-gateway-in-networking/)
 * [Difference Between Router and Switch](https://www.geeksforgeeks.org/computer-networks/difference-between-router-and-switch/)
 * [Difference between layer-2 and layer-3 switches](https://www.geeksforgeeks.org/computer-networks/difference-between-layer-2-and-layer-3-switches/)
+* [Routing Tables in Computer Network](https://www.geeksforgeeks.org/computer-networks/routing-tables-in-computer-network/)
+* [What Is Next-Hop?](https://jumpcloud.com/it-index/what-is-next-hop)
+* [Default route](https://en.wikipedia.org/wiki/Default_route)
+* [Longest prefix match](https://en.wikipedia.org/wiki/Longest_prefix_match)
