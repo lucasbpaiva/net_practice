@@ -10,3 +10,5 @@
 * [What Is Next-Hop?](https://jumpcloud.com/it-index/what-is-next-hop)
 * [Default route](https://en.wikipedia.org/wiki/Default_route)
 * [Longest prefix match](https://en.wikipedia.org/wiki/Longest_prefix_match)
+* [Public vs private IP address: the ranges, NAT and how to find yours](https://vmheaven.io/blog/comparisons/public-vs-private-ip)
+* [Reserved IP Addresses](https://www.geeksforgeeks.org/computer-networks/reserved-ip-addresses/)
